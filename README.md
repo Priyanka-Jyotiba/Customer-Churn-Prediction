@@ -287,37 +287,11 @@ This project demonstrates a complete, real-world data science workflow — from 
 
 ---
 
-## 📄 Resume / Portfolio Descriptions
-
-### 📝 Resume Project Description (ATS-Friendly Bullet Points)
-
-**Customer Churn Prediction | Python, Scikit-learn, Streamlit**
-- Built an end-to-end machine learning pipeline on a 7,000+ record telecom dataset, performing data cleaning, feature engineering, and encoding to prepare data for predictive modeling.
-- Trained and evaluated Logistic Regression and Random Forest classifiers, achieving 84.4% ROC-AUC by optimizing for precision, recall, and F1 score on an imbalanced target class.
-- Conducted exploratory data analysis using Matplotlib and Seaborn to identify key churn drivers (contract type, tenure, service usage), translating findings into actionable business recommendations.
-- Deployed the trained model as an interactive Streamlit web application, enabling real-time churn risk prediction from user-input customer data.
-
-### 🐙 GitHub Project Description (short)
-> End-to-end Customer Churn Prediction project using Python and Scikit-learn. Includes data cleaning, EDA, feature engineering, Logistic Regression & Random Forest models (ROC-AUC 0.84), and a Streamlit web app for real-time churn prediction.
-
-### 💼 LinkedIn Project Description
-> 🚀 Built a Customer Churn Prediction system to help telecom businesses proactively identify at-risk customers.
->
-> Using Python, Pandas, and Scikit-learn, I cleaned and engineered features from a 7,000+ customer dataset, trained and compared Logistic Regression and Random Forest models (achieving 0.84 ROC-AUC), and visualized key churn drivers with Matplotlib/Seaborn.
->
-> The biggest insight? Contract type and customer tenure are the strongest predictors of churn — customers on month-to-month contracts churn ~14x more than those on two-year contracts.
->
-> I deployed the final model as an interactive Streamlit app where you can enter a customer's profile and get an instant churn risk prediction. 
->
-> #DataScience #MachineLearning #Python #Streamlit #DataAnalytics
-
----
-
 ## 👤 Author
 
-**[Your Name]**
+**[Priyanka Jyotiba]**
 Aspiring Data Analyst / Data Scientist
-📧 [your.email@example.com] | 🔗 [LinkedIn] | 🐙 [GitHub]
+📧 [pinkupriyanka910@gmail.com] | 🔗 [https://www.linkedin.com/in/priyanka-jyotiba] | 🐙 [https://github.com/Priyanka-Jyotiba]
 
 ---
 
